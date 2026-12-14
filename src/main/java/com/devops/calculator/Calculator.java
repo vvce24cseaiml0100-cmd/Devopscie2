@@ -21,3 +21,9 @@ public class Calculator {
         return (double) a / b;
     }
 }
+private String password = "admin123";
+
+public void unusedMethod() {
+    int unusedVariable = 100;
+    System.out.println("Code smell example");
+}
