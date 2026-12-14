@@ -1,8 +1,9 @@
-package com.devops.calculator;
+package com.example;
 
 public class Calculator {
 
     public int add(int a, int b) {
+        int unusedValue = 100;
         return a + b;
     }
 
@@ -14,16 +15,10 @@ public class Calculator {
         return a * b;
     }
 
-    public double divide(int a, int b) {
+    public int divide(int a, int b) {
         if (b == 0) {
-            throw new IllegalArgumentException("Cannot divide by zero");
+            throw new ArithmeticException("Cannot divide by zero");
         }
-        return (double) a / b;
+        return a / b;
     }
-}
-private String password = "admin123";
-
-public void unusedMethod() {
-    int unusedVariable = 100;
-    System.out.println("Code smell example");
 }
